@@ -8,7 +8,7 @@
 
 
 ## Research Projects
-- 🦖 **[DITR](https://github.com/VisualComputingInstitute/DITR)** - DINO in the Room: Leveraging 2D Foundation Models for 3D Segmentation
+- 🦖 **[DITR](https://github.com/VisualComputingInstitute/ditr)** - DINO in the Room: Leveraging 2D Foundation Models for 3D Segmentation
 - 🌫️ **[diffusion-e2e-ft](https://github.com/VisualComputingInstitute/diffusion-e2e-ft)** - Fine-Tuning Image-Conditional Diffusion Models is Easier than You Think
 - 📍 **[point2vec](https://github.com/karimknaebel/point2vec)** - Self-Supervised Representation Learning on Point Clouds
 
