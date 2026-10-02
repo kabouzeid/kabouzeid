@@ -8,6 +8,7 @@
 
 
 ## Research Projects
+- 🏹 **[ARROW](https://github.com/ifradlin/arrow)** - 4D reconstruction and tracking
 - 🌊 **[SurGe](https://github.com/karimknaebel/surge)** - Improved local surface geometry in point maps via a Neighborhood Attention Decoder (NAD)
 - 🦖 **[DITR](https://github.com/VisualComputingInstitute/ditr)** - DINO in the Room: Leveraging 2D Foundation Models for 3D Segmentation
 - 🌫️ **[diffusion-e2e-ft](https://github.com/VisualComputingInstitute/diffusion-e2e-ft)** - Fine-Tuning Image-Conditional Diffusion Models is Easier than You Think
